@@ -1,6 +1,7 @@
 #Operations detection system
 university_number = str(input("Enter University number: "))
 #Input number of courses and validate
+#-------------------------------------#
 num_of_courses = 0
 while num_of_courses < 3:
     num_of_courses = int(input("Enter number of courses (At least 3 subjects) : "))
